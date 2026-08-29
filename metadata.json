@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard: Real-Time Phishing Threat Detector",
+  "description": "Real-time AI and heuristic phishing URL scanner with risk breakdowns, crowdsourced threat reporting, gamified bounty points, leaderboard, and security drills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
